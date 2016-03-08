@@ -15,17 +15,28 @@ Founder-Affinity-Groups-Represented:
 
 Status:{Public/Private}
 
-## FY Year
+Logo:{url}
 
+## FY Year (Current)
+CEO:{name{sex,affinity-group,birth-year}}
 
+President:{name{sex,affinity-group,birth-year}
 
-### Current
 Status:{Public/Private}
-
-Size:{number}
-
-Number-of-Employees:{number}
 
 Market-Cap:{USD}
 
-Logo:{url}
+Revenue:{USD}
+
+Number-of-Employees:{number}
+
+
+
+## Define Groups
+
+Gender
+
+Affinity Groups
+
+Age Groups
+
